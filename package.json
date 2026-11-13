@@ -5,7 +5,7 @@
   "description": "Static demo: Feather Scope Pro blueprint check (reminders, gift cards, texts, hours, quotes). No build step.",
   "type": "module",
   "scripts": {
-    "start": "npx --yes serve@14 -l 3000 ."
+    "start": "node init && npx --yes serve@14 -l 3000 ."
   },
   "license": "UNLICENSED"
 }
